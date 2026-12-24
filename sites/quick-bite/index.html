@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quick Bite | Pizza, Frankie, Maggi aur Chai, Azad Road</title>
+<meta name="description" content="Quick Bite, Church Road, Azad Road. Chai ₹15 se, pizza ₹40 se. Poora menu dekho aur WhatsApp par order bhejo.">
+<meta name="theme-color" content="#f7b733">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%2316213f'/><path d='M7 10c6-3 12-3 18 0l-9 16z' fill='%23f7b733'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Mukta:wght@400;600;700&family=Rozha+One&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#menu">Seedha menu par jao</a>
+<header class="nav" id="nav">
+  <a class="logo" href="#top">Quick Bite</a>
+  <nav aria-label="Main"><a href="#menu">Menu</a><a href="#burst">Cheese Burst</a><a href="#jodi">Jodi</a><a href="#pata">Pata</a></nav>
+  <button class="btn dark" data-cart><span data-i="bag"></span>Order <b class="n" data-n>0</b></button>
+  <button class="burger" id="burger" aria-label="Menu kholo" aria-expanded="false" data-i="menu"></button>
+</header>
+<div class="over" id="over" inert><button class="close" aria-label="Band karo" data-i="x"></button><a href="#menu">Menu</a><a href="#burst">Cheese Burst</a><a href="#jodi">Jodi</a><a href="#pata">Pata</a></div>
+
+<main id="top">
+<section class="hero">
+  <div class="rays" aria-hidden="true"></div>
+  <div class="htext">
+    <p class="om" lang="sa">॥ ॐ श्री गणेशाय नमः ॥</p>
+    <h1><span class="ln">Bhook lagi?</span> <span class="ln">Quick Bite</span> <span class="ln"><em>hai na.</em></span></h1>
+    <p class="sub">Cheese se bhari pizza, garam frankie, masala Maggi aur kadak chai. Church Road par, jeb ke hisaab se.</p>
+    <div class="cta"><a class="btn red mag" href="#menu">Menu dekho <span data-i="arrow"></span></a><a class="btn line" href="tel:+918434926412"><span data-i="phone"></span>8434926412</a></div>
+  </div>
+  <div class="hpizza"><div class="spin" id="pizza"></div>
+    <a class="tag t1" href="#c-chai"><span>Tea</span><b>₹15</b></a><a class="tag t2" href="#c-pizza"><span>Burger Pizza</span><b>₹40</b></a><a class="tag t3" href="#c-maggi"><span>Masala Maggi</span><b>₹30</b></a>
+  </div>
+</section>
+<div class="marq" aria-hidden="true"><div id="marq"></div></div>
+
+<section class="menu" id="menu">
+  <div class="mhead">
+    <div><h2>Poora menu, <em>seedhe daam</em></h2><p>Jo pasand aaye uspe plus dabao. Order ban jayega, phir WhatsApp par bhej do.</p></div>
+    <div class="budget"><label for="bud">Aaj ka budget <output id="budv" for="bud">₹200</output></label><input id="bud" type="range" min="15" max="200" step="5" value="200"><div class="bq" id="bq"></div><p id="budt" aria-live="polite"></p></div>
+  </div>
+  <div class="cats" id="cats"></div>
+  <div class="grid" id="grid"></div>
+  <noscript><p>Menu dekhne ke liye JavaScript on karein, ya call karein: 8434926412, 8541083880.</p></noscript>
+</section>
+
+<section class="burst" id="burst"><div class="stick">
+  <div class="btext"><h2>Signature <em>Cheese Burst</em></h2><p>Scroll karke slice kheecho, cheese saath mein aayega.</p><p class="price">₹<span data-count="200">200</span></p><button class="btn gold mag" data-add="Signature Cheese Burst">Order mein daalo <span data-i="plus"></span></button></div>
+  <div class="bart" id="bart"></div>
+</div></section>
+
+<section class="jodi" id="jodi">
+  <h2>Soch mat, <em>jodi utha</em></h2>
+  <div class="jg" id="jg"></div>
+  <p class="small">Jodi ka total menu ke rate jodkar bana hai.</p>
+</section>
+
+<section class="pata" id="pata">
+  <div class="sart" id="sart"></div>
+  <div class="ptext"><h2>Aa jao, <em>garam hai</em></h2>
+    <address>Church Road, Near Metha Compound,<br>Azad Road</address>
+    <div class="calls"><a href="tel:+918434926412"><span data-i="phone"></span>8434926412</a><a href="tel:+918541083880"><span data-i="phone"></span>8541083880</a></div>
+    <a class="btn dark mag" id="map" target="_blank" rel="noopener"><span data-i="pin"></span>Raasta dekho</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="fr"><p class="tl">The real taste of every bite</p><nav aria-label="Footer"><a href="#menu">Menu</a><a href="#burst">Cheese Burst</a><a href="#jodi">Jodi</a><a href="#pata">Pata</a></nav><a class="btn gold" href="#top">Upar jao <span data-i="up"></span></a></div>
+  <div class="big" aria-hidden="true">Quick Bite</div>
+</footer>
+
+<button class="fab" id="fab" data-cart><span data-i="bag"></span><span><b data-n>0</b> item</span><b data-t>₹0</b></button>
+<div class="shade" id="shade"></div>
+<aside class="cart" id="cart" role="dialog" aria-modal="true" aria-label="Aapka order" inert>
+  <div class="ch"><h2>Aapka order</h2><button class="close" aria-label="Order band karo" data-i="x"></button></div>
+  <ul id="list"></ul>
+  <div class="cf"><label for="who">Naam</label><input id="who" autocomplete="name" placeholder="Jis naam se order hai">
+    <label for="note">Koi baat batani hai?</label><input id="note" placeholder="Jaise: mirchi kam">
+    <p class="tot"><span>Total</span><b data-t>₹0</b></p>
+    <a class="btn red" id="wa" target="_blank" rel="noopener"><span data-i="send"></span>WhatsApp par bhejo</a>
+    <p class="small">WhatsApp khulega, wahan send dabana. Order dukaan ke confirm karne par pakka hoga.</p></div>
+</aside>
+<script src="lib/gsap.min.js"></script>
+<script src="lib/ScrollTrigger.min.js"></script>
+<script src="lib/lenis.min.js"></script>
+<script src="menu.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
